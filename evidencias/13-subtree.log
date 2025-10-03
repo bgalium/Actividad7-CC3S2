@@ -1,0 +1,16 @@
+* f4d4f2a (HEAD -> main) Merge branch 'feature-subtree'
+| * 2099c30 (feature-subtree) Merge commit '2392d5c0346f0ed95a1305fea8a0cb57869008c5' as 'vendor/sub-app'
+|/  
+* f769833 Merge branches 'feat-a' and 'feat-b'
+| * 8bcbc0a (feat-b) cambio feat-b
+* | 3f72a0d (feat-a) cambio feat-a
+|/  
+* 1735033 Merge validado y sellado
+| * 5f594cd (feature-validate) Implementacion a validar
+|/  
+* 6c027d7 (feature-rebase) commit 2 en rebase
+* a83e8d8 commit 1 en rebase
+* 0e62239 Commit divergente que impide FF
+| * d977fd4 (feature-ffonly) feature que debe fallar el ff-only
+|/  
+* d45121c Commit base para variantes DevOps

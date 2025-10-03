@@ -1,0 +1,6 @@
+* 6c027d7 (HEAD -> main, feature-rebase) commit 2 en rebase
+* a83e8d8 commit 1 en rebase
+* 0e62239 Commit divergente que impide FF
+| * d977fd4 (feature-ffonly) feature que debe fallar el ff-only
+|/  
+* d45121c Commit base para variantes DevOps

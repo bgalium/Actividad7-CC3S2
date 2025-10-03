@@ -1,0 +1,4 @@
+* 0e62239 (HEAD -> main) Commit divergente que impide FF
+| * d977fd4 (feature-ffonly) feature que debe fallar el ff-only
+|/  
+* d45121c Commit base para variantes DevOps
